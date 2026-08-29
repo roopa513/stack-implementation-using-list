@@ -1,0 +1,72 @@
+class Stack:
+    l=[]
+    def push(self):
+        x = int(input("enter the element"))
+        self.l.append(x)
+        print(x,"is pushed to the stack")
+    def pop(self):
+        if len(self.l) ==0:
+            print("stack is empty")
+        else:
+            y=self.l.pop()
+            print(y,"top most element is poped")
+
+    def peek(self):
+        if len(self.l)==0:
+            print("stack is empty")
+        else:
+            print("topmost element is:",self.l[-1])
+    def display1(self):
+        if len(self.l) ==0:
+            print("stack is empty")
+        else:
+            print("stack elements (top to bottom):")
+            for i in range(len(self.l)-1,-1,-1):
+                print(self.l[i],end=" ")
+    def  display2(self):
+        if len(self.l) ==0:
+            print("stack is empty")
+        else:
+            print("stack elements (bottom to top):")
+            for i in range(0,len(self.l),1):
+                print(self.l[i],end=" ")
+    def length(self):
+        print("length of the stack is:",len(self.l),end=" ")
+
+L1=Stack()
+
+while True:
+    print("\n====STACK MENU====")
+    print("1. Push An Element")
+    print("2. Pop An Element")
+    print("3. Peek An Element")
+    print("4. Display Stack From Top To Bottom")
+    print("5. Display Stack From Bottom To Top")
+    print("6. Length Of Stack")
+    print("7. Exit")
+    choice=int(input("enter your choice:"))
+
+    if choice==1:
+
+        L1.push()
+    elif choice==2:
+
+        L1.pop()
+    elif choice==3:
+
+        L1.peek()
+    elif choice==4:
+
+        L1.display1()
+    elif choice==5:
+
+        L1.display2()
+
+    elif choice==6:
+        L1.length()
+
+    elif choice==7:
+        print("End Of Stack")
+        break
+    else:
+        print("Invalid Choice")
